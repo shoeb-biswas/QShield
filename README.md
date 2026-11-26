@@ -74,3 +74,23 @@ MD. Shoeb Hossain
 B.Sc. in Software Engineering
 Daffodil International University, Bangladesh
 
+
+## Implemented Components
+
+- BB84 quantum state encoding
+- Alice quantum state preparation
+- Bob quantum measurement
+- Ideal Alice-Bob integration
+- Automated unit testing
+
+## Running Tests
+
+From the project root directory:
+
+    PYTHONPATH=src python -m pytest tests/ -v
+
+Current baseline: 20 passing tests.
+
+## Development Journal
+
+- [Day 2 — BB84 Quantum Engine](docs/day02.md)
