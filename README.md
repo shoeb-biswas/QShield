@@ -81,6 +81,11 @@ Daffodil International University, Bangladesh
 - Alice quantum state preparation
 - Bob quantum measurement
 - Ideal Alice-Bob integration
+- Vectorized BB84 key sifting
+- Quantum Bit Error Rate calculation
+- Random parameter estimation
+- Public sample removal
+- Ideal BB84 pipeline integration
 - Automated unit testing
 
 ## Running Tests
@@ -89,8 +94,9 @@ From the project root directory:
 
     PYTHONPATH=src python -m pytest tests/ -v
 
-Current baseline: 20 passing tests.
+Current baseline: 44 passing tests.
 
 ## Development Journal
 
 - [Day 2 — BB84 Quantum Engine](docs/day02.md)
+- [Day 3 — Key Sifting and QBER Engine](docs/day03.md)
